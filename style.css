@@ -1,0 +1,45 @@
+body{
+    background: hsl(212, 45%, 89%) ;
+}
+div{
+    background: white;
+    width: 250px;
+    height: 420px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(10,30,60,0.10), 0 4px 12px rgba(10,30,60,0.06);
+}
+img{
+    height: 230px;
+    width: auto;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(10,30,60,0.12), 0 3px 8px rgba(10,30,60,0.06);
+}
+main{
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 150px;
+}
+.h_1{
+  color: hsl(218, 44%, 22%);
+  font-family: outfit_bold;
+  font-size: 20px;
+}
+.p_2{
+    font-size: 15px;
+    font-family: outfit_regular;
+    color: hsl(216, 15%, 48%);
+
+}
+@font-face {
+    font-family:  outfit_bold;
+    src: url(fonts/Outfit-Bold.ttf);
+    font-weight: 700;
+}
+@font-face{
+    font-family: outfit_regular;
+    src: url(fonts/Outfit-Regular.ttf);
+    font-weight: 400;
+}
